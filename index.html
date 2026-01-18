@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Resume (Console Version)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <h1>Jhon Mark A. David</h1>
+
+  <p><strong>Email:</strong> jhonmarkdavid0418@email.com</p>
+  <p><strong>Age:</strong> 19 Years Old</p>
+  <p><strong>Contact Number:</strong> 09672984766</p>
+  <p><strong>Address:</strong> San Isidro Resettlement, Magalang, Pampanga</p>
+
+  <hr>
+
+  <h2>About Me</h2>
+  <p>
+    I am a motivated beginner web developer with basic knowledge of
+    HTML and JavaScript. I am willing to learn and improve my skills.
+  </p>
+
+  <hr>
+
+  <h2>Skills</h2>
+  <ul>
+    <li>HTML</li>
+    <li>JavaScript</li>
+    <li>Basic CSS</li>
+    <li>Problem Solving</li>
+  </ul>
+
+  <hr>
+
+  <h2>Experience</h2>
+  <ul>
+    <li>Jollibee - 2025</li>
+    <li>Molex - 2024</li>
+  </ul>
+
+  <hr>
+
+  <h2>Education</h2>
+  <p>2nd Year College Student</p>
+
+  <hr>
+
+  <!-- JAVASCRIPT CONSOLE OUTPUT -->
+  <script>
+    const resumeInfo = {
+      name: "Jhon Mark A. David",
+      email: "jhonmarkdavid0418@email.com",
+      age: 19,
+      contactNumber: "09672984766",
+      address: "San Isidro Resettlement, Magalang, Pampanga",
+      about: "Motivated beginner web developer with basic knowledge of HTML and JavaScript.",
+      skills: [
+        "HTML",
+        "JavaScript",
+        "Basic CSS",
+        "Problem Solving"
+      ],
+      experience: [
+        "Jollibee - 2025",
+        "Molex - 2024"
+      ],
+      education: "2nd Year College Student"
+    };
+
+    console.log("===== RESUME INFORMATION =====");
+    console.log("Name:", resumeInfo.name);
+    console.log("Email:", resumeInfo.email);
+    console.log("Age:", resumeInfo.age);
+    console.log("Contact Number:", resumeInfo.contactNumber);
+    console.log("Address:", resumeInfo.address);
+
+    console.log("===== ABOUT ME =====");
+    console.log(resumeInfo.about);
+
+    console.log("===== SKILLS =====");
+    resumeInfo.skills.forEach(skill => console.log(skill));
+
+    console.log("===== EXPERIENCE =====");
+    resumeInfo.experience.forEach(exp => console.log(exp));
+
+    console.log("===== EDUCATION =====");
+    console.log(resumeInfo.education);
+
+    console.log("===== END OF RESUME =====");
+  </script>
+
+</body>
+</html>
